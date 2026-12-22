@@ -1,0 +1,34 @@
+{
+  "model": "ExtraTreesClassifier inside sklearn Pipeline",
+  "features": [
+    "Age",
+    "Sex",
+    "ALB",
+    "ALP",
+    "ALT",
+    "AST",
+    "BIL",
+    "CHE",
+    "CHOL",
+    "CREA",
+    "GGT",
+    "PROT"
+  ],
+  "classes": {
+    "0": "Blood Donor",
+    "1": "Suspect Blood Donor",
+    "2": "Hepatitis",
+    "3": "Fibrosis",
+    "4": "Cirrhosis"
+  },
+  "held_out_test_metrics": {
+    "accuracy": 0.943089430894309,
+    "precision_macro": 0.7180952380952381,
+    "recall_macro": 0.8310591900311527,
+    "f1_macro": 0.7247112635791881,
+    "train_f1_macro": 0.8751845601774184
+  },
+  "trained_rows": 615,
+  "trained_at": "2026-12-22T20:21:40.584976+00:00",
+  "trained_locally": true
+}
